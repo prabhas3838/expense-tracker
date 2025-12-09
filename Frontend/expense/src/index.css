@@ -1,0 +1,75 @@
+/* Google Font – MUST COME FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global CSS Variables */
+:root {
+  --font-display: "Poppins", sans-serif;
+  --color-primary: #875c75;
+}
+
+/* Base styles */
+@layer base {
+  html {
+    font-family: var(--font-display);
+  }
+
+  body {
+    background-color: #fcfbfc;
+    overflow-x: hidden;
+  }
+}
+
+.input-box{
+  @apply flex justify-between gap-3 text-sm text-black bg-slate-100 rounded px-4 py-3 mb-4 mt-3 border-slate-200 outline-none
+}
+/* Styles for the main widget container */
+.card {
+  background-color: #ffffff; /* White background */
+  border-radius: 12px; /* Rounded corners */
+  padding: 24px; /* Internal padding */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), /* Subtle shadow */
+              0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb; /* Light gray border */
+  transition: box-shadow 0.3s ease; /* Smooth transition for hover effects */
+  width: 100%; /* Ensure it fills its container */
+}
+
+/* Optional: Add a slight lift effect on hover */
+.card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+              0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* Styles for action buttons within the card header */
+.card-btn {
+  display: flex; /* Allows icon and text to sit side-by-side */
+  align-items: center; /* Vertically center icon and text */
+  gap: 4px; /* Small space between "See All" text and the arrow icon */
+  font-size: 0.875rem; /* Text size (e.g., 14px) */
+  font-weight: 500; /* Medium weight */
+  color: #4f46e5; /* A primary blue/indigo color */
+  background: none; /* No background */
+  border: none; /* No border */
+  cursor: pointer;
+  text-decoration: none; /* Remove underline if used as a Link */
+  padding: 4px 8px; /* Small padding */
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: #f3f4f6; /* Light background on hover */
+  color: #3730a3; /* Slightly darker color on hover */
+}
+
+/* Style the icon within the button */
+.card-btn svg {
+  margin-top: 1px; /* Slight alignment correction for the icon */
+  font-size: 1rem; /* Ensure the icon is a standard size */
+}
